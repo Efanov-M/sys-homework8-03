@@ -5,18 +5,22 @@ stages:
 
 test:
   stage: test
+  tags:
+    - shell
   script:
     - echo "Running tests"
     - echo "No tests defined yet"
 
 build:
   stage: build
+  tags:
+    - shell
   script:
     - echo "Building project"
-    - echo "Build completed"
 
 deploy:
   stage: deploy
+  tags:
+    - shell
   script:
-    - echo "Deploy stage"
-  when: manual
+    - echo "Deploying project"
