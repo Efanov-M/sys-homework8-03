@@ -1,0 +1,22 @@
+stages:
+  - test
+  - build
+  - deploy
+
+test:
+  stage: test
+  script:
+    - echo "Running tests"
+    - echo "No tests defined yet"
+
+build:
+  stage: build
+  script:
+    - echo "Building project"
+    - echo "Build completed"
+
+deploy:
+  stage: deploy
+  script:
+    - echo "Deploy stage"
+  when: manual
